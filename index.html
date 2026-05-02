@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>像素角色动作演示</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 20px;
+            font-family: 'Arial', sans-serif;
+            color: #fff;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            text-align: center;
+        }
+        h1 {
+            margin-bottom: 40px;
+            font-size: 36px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+        }
+        .card {
+            background: rgba(255,255,255,0.1);
+            backdrop-filter: blur(10px);
+            border-radius: 12px;
+            padding: 20px;
+            border: 1px solid rgba(255,255,255,0.2);
+            box-shadow: 0 8px 32px rgba(0,0,0,0.2);
+            transition: transform 0.3s;
+        }
+        .card:hover {
+            transform: translateY(-5px);
+        }
+        .card h2 {
+            margin-bottom: 15px;
+            font-size: 20px;
+            font-weight: normal;
+        }
+        .card img {
+            width: 120px;
+            height: 120px;
+            image-rendering: pixelated;
+            image-rendering: crisp-edges;
+            border: 2px solid rgba(255,255,255,0.3);
+            border-radius: 8px;
+            background: rgba(0,0,0,0.2);
+            padding: 10px;
+        }
+        .info {
+            margin-top: 50px;
+            opacity: 0.8;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🎮 像素角色动作演示</h1>
+        <div class="grid">
+            <div class="card">
+                <h2>正面行走</h2>
+                <img src="动作1_正面行走.gif" alt="正面行走">
+            </div>
+            <div class="card">
+                <h2>左前侧行走</h2>
+                <img src="动作2_左前侧行走.gif" alt="左前侧行走">
+            </div>
+            <div class="card">
+                <h2>左侧行走</h2>
+                <img src="动作3_左侧行走.gif" alt="左侧行走">
+            </div>
+            <div class="card">
+                <h2>右侧行走</h2>
+                <img src="动作4_右侧行走.gif" alt="右侧行走">
+            </div>
+            <div class="card">
+                <h2>背面行走</h2>
+                <img src="动作5_背面行走.gif" alt="背面行走">
+            </div>
+        </div>
+        <div class="info">
+            所有动画为4帧循环，帧率15FPS，像素风格放大后保持锐利
+        </div>
+    </div>
+</body>
+</html>
